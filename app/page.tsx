@@ -115,7 +115,7 @@ export default function Home() {
           </div>
         </div>
         <div className="max-w-6xl mx-auto mt-12 pt-8 border-t border-gray-800 text-center text-sm text-gray-600">
-          © {new Date().getFullYear()} Raíz Colombia. Todos los derechos reservados.
+          © 2026 Raíz Colombia. Todos los derechos reservados.
         </div>
       </footer>
       
